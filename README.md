@@ -1,6 +1,6 @@
 # TP1 : Staging et ingestion (Vélib')
 
-**Nom :** <ELI  MOKTAR>
+**Nom :** ELI  MOKTAR
 **Dépôt du squelette SQL :** https://github.com/eliiimk/SQL-
 
 ## API choisie
