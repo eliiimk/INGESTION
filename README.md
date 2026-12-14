@@ -59,3 +59,9 @@ Après la panne, le run suivant a donné 507 insérées et 1018 doublons (507 + 
 - **Qu'y a-t-il dans la base pour ce run_id ?** Rien : `store()` n'a jamais été appelé, aucune connexion Oracle n'a été ouverte.
 - **Que ferais-je demain matin ?** Lire la trace (fonction, code HTTP, URL), ouvrir l'URL dans le navigateur pour savoir si l'API a changé ou est en panne, corriger, puis relancer. La relance est sans risque grâce à la contrainte UNIQUE.
 - Après remise de la bonne URL, le total est passé de 1525 à 2032 : exactement les lignes nouvelles, rien de perdu ni de dupliqué.
+
+
+
+## Les Commandes de lancement 
+pip install -r requirements.txt
+python -m ingest.ingest_velib
