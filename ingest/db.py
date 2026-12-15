@@ -4,10 +4,11 @@ import os
 import oracledb
 
 
-def connect():
+def connect(prefix: str = "DB"):
+    """prefix DB = staging ; INT = integration ; MART = mart (variables du .env)."""
     return oracledb.connect(
-        user=os.environ["DB_USER"],
-        password=os.environ["DB_PASSWORD"],
+        user=os.environ[f"{prefix}_USER"],
+        password=os.environ[f"{prefix}_PASSWORD"],
         dsn=os.environ["DB_DSN"],
     )
 
