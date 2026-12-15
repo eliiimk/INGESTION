@@ -1,4 +1,4 @@
-"""Assemble HTTP, base et insertion."""
+"""Assemble HTTP, base et insertion (Vélib : pas de pagination)."""
 import uuid
 
 from dotenv import load_dotenv
@@ -18,8 +18,9 @@ def main() -> None:
     items = get_json(URL)["data"]["stations"]
     conn = connect()
     try:
-        inserees, doublons = store(conn.cursor(), items, SOURCE, URL, run_id)
-        conn.commit()  # un seul commit : tout ou rien
+        inserees, doublons = store(conn.cursor(), "velib_raw", items,
+                                   SOURCE, URL, run_id, key="station_id")
+        conn.commit()
     finally:
         conn.close()
     print(f"run {run_id} : {inserees} insérées, {doublons} doublons")
