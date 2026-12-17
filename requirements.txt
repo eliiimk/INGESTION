@@ -8,4 +8,4 @@ pycparser==3.12
 python-dotenv==1.2.4
 requests==2.34.2
 typing_extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
